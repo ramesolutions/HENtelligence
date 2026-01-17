@@ -69,7 +69,7 @@ Help validate the system!
 - Environmental conditions tested
 
 **How to share:**
-1. Open a [Discussion](https://github.com/yourusername/hentelligence/discussions)
+1. Open a [Discussion](https://github.com/ramesolutions/hentelligence/discussions)
 2. Category: "Show and Tell"
 3. Include photos, data, and insights
 
